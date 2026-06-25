@@ -14,6 +14,10 @@ $items = [
         'url' => ['/site/index'],
     ],
     [
+        'label' => 'Project Management',
+        'url' => ['/pm/default/index'],
+    ],
+    [
         'label' => 'About',
         'url' => ['/site/about'],
     ],

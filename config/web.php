@@ -47,6 +47,11 @@ $config = [
             ],
         ],
         'db' => $db,
+        'pmDb' => [
+            'class' => \yii\db\Connection::class,
+            'dsn' => 'sqlite:' . str_replace('\\', '/', dirname(__DIR__) . '/modules/pm/data/pm.sqlite'),
+            'charset' => 'utf8',
+        ],
         /*
         'urlManager' => [
             'enablePrettyUrl' => true,
@@ -55,6 +60,11 @@ $config = [
             ],
         ],
         */
+    ],
+    'modules' => [
+        'pm' => [
+            'class' => \app\modules\pm\Module::class,
+        ],
     ],
     'params' => $params,
 ];
